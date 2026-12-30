@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.CinePreviewTV" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/cinema_bg</item>
+        <item name="android:colorBackground">@color/cinema_bg</item>
+        <item name="android:statusBarColor">@color/cinema_bg</item>
+        <item name="android:navigationBarColor">@color/cinema_bg</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+</resources>

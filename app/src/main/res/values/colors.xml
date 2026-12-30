@@ -1,0 +1,5 @@
+<resources>
+    <color name="cinema_bg">#080A10</color>
+    <color name="cinema_surface">#121622</color>
+    <color name="cinema_accent">#E50914</color>
+</resources>
